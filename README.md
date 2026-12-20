@@ -93,4 +93,4 @@ The recommended settings are based on the lowest energy consumption (Watt-min) f
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under [MITNC-1.0](LICENSE).
